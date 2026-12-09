@@ -35,7 +35,7 @@ with Claude Code.
 | **[PatStat](https://github.com/dannyude/Pat-Stat)** | Multi-tenant patient status platform. Tenant-scoped routes with cross-hospital refusal tests, role-based access, real-time updates over authenticated WebSockets, Firebase push via Celery. `248 tests · 12 migrations · CI` |
 | **[Intentra](https://github.com/Soar-On-Technologies-Global-Concept-Ltd/ETHOnline-Startup/tree/main/intentra-monorepo)** | *ETHOnline 2026, four-person team.* I wrote the FastAPI backend: a transaction state machine with a transition table, row locks and an audit log; EIP-712 signature checks; idempotency keys. `150 tests · first Web3 project` |
 | **[DocFlow API](https://github.com/dannyude/DockFlow_API)** | LLM document extraction: documents are split, extracted concurrently and merged into schema-driven JSON on Celery workers; Redis circuit breaker, Bloom-filter dedup, webhook callbacks. |
-| **[MediReminder API](https://github.com/dannyude/medication-reminder-api)** | Refresh-token rotation with reuse detection, Redis rate limiting, Google OAuth; Firebase push with SMS fallback. `73 tests` |
+| **[MediReminder API](https://github.com/dannyude/medication-reminder-api)** | Refresh-token rotation with reuse detection, Redis rate limiting, Google OAuth; Firebase push with SMS fallback. `72 tests` |
 | **[System design guide](https://github.com/dannyude/system-design-fundamentals)** | Free, 71 pages, 30 diagrams, CC BY 4.0: one app grown from a single server, adding each component when it's needed. |
 | **[ICBM Bootcamp](https://github.com/dannyude/ICBM-Technical-Bootcamp-Cohort-Two)** | The backend curriculum I wrote for my cohort: Python fundamentals through a full FastAPI REST API, with worked solutions. |
 
